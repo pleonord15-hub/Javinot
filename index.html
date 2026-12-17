@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d3a">
+<title>JAVINOT — Ensemble vers la réussite</title>
+<style>
+:root{--navy:#101d3a;--navy2:#1b2b4b;--gold:#e9bd59;--ink:#182238;--muted:#667085;--bg:#f4f6fa;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}
+header{background:var(--navy);color:white;padding:22px 18px 18px;border-bottom:3px solid var(--gold)}
+.brand{font-size:27px;font-weight:850;letter-spacing:2px;color:var(--gold)}.tag{font-size:12px;color:#e6eaf2;margin-top:3px}
+.wrap{max-width:760px;margin:auto;padding:16px}.hero{background:linear-gradient(135deg,var(--navy),#243b64);color:white;padding:22px;border-radius:18px;margin:8px 0 18px}
+.hero h1{font-size:24px;line-height:1.15;margin:0 0 9px}.hero p{color:#e0e6f1;margin:0 0 16px;font-size:14px}
+.btn{border:0;border-radius:12px;padding:12px 15px;background:var(--gold);color:#17233c;font-weight:750;font-size:14px;cursor:pointer}
+.btn.secondary{background:#edf0f5;color:var(--navy)}.btn.full{width:100%}
+h2{font-size:18px;margin:20px 0 12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.tile,.card{background:white;border:1px solid #e7eaf0;border-radius:15px;padding:15px;box-shadow:0 3px 12px #101d3a08}
+.tile .ico{font-size:23px}.tile strong{display:block;margin:7px 0 3px}.tile small,.muted{color:var(--muted);font-size:12px;line-height:1.45}
+nav{position:sticky;bottom:0;background:white;border-top:1px solid #e5e8ef;display:flex;justify-content:space-around;padding:8px 2px calc(8px + env(safe-area-inset-bottom));z-index:5}
+nav button{border:0;background:none;color:#596579;font-size:11px;padding:6px 7px;cursor:pointer}nav button span{display:block;font-size:19px;margin-bottom:2px}nav button.active{color:#9b7118;font-weight:800}
+.page{display:none}.page.active{display:block}.field{margin:11px 0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid #d8deea;border-radius:10px;padding:12px;font:inherit;background:white}
+.row{display:flex;gap:9px;align-items:center}.pill{display:inline-block;background:#fff4d7;color:#76540d;padding:5px 9px;border-radius:30px;font-size:11px;font-weight:700}
+.notice{background:#fff8e8;border:1px solid #f1dfb2;border-radius:12px;padding:12px;font-size:12px;color:#6b531c;line-height:1.5}
+.item{padding:13px 0;border-bottom:1px solid #edf0f4}.item:last-child{border:0}.price{font-weight:800;color:#8b6411}
+footer{text-align:center;color:#7a8495;font-size:11px;padding:20px}
+.hidden{display:none!important}
+@media(min-width:600px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.wrap{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="brand">JAVINOT</div><div class="tag">Ensemble vers la réussite.</div></header>
+<main class="wrap">
+<section id="home" class="page active">
+ <div class="hero"><span class="pill">VERSION 1.0 · DÉMONSTRATION</span><h1>Bienvenue sur JAVINOT</h1><p>Découvre des services, des opportunités et des professionnels près de toi. Construisons la réussite ensemble.</p><button class="btn" onclick="showPage('services')">Découvrir les services</button></div>
+ <h2>Les espaces JAVINOT</h2>
+ <div class="grid">
+  <div class="tile" onclick="showPage('tasks')"><div class="ico">🎯</div><strong>JAVINOT TASKS</strong><small>Découvrir des missions</small></div>
+  <div class="tile" onclick="showPage('market')"><div class="ico">🛍️</div><strong>JAVINOT MARKET</strong><small>Produits et petites annonces</small></div>
+  <div class="tile" onclick="showPage('services')"><div class="ico">🧰</div><strong>JAVINOT SERVICES</strong><small>Trouver un professionnel</small></div>
+  <div class="tile" onclick="showPage('community')"><div class="ico">🤝</div><strong>JAVINOT COMMUNITY</strong><small>Échanger et partager</small></div>
+  <div class="tile" onclick="showPage('account')"><div class="ico">👤</div><strong>MON ESPACE</strong><small>Profil de démonstration</small></div>
+  <div class="tile" onclick="showPage('admin')"><div class="ico">⚙️</div><strong>JAVINOT ADMIN</strong><small>Vue administrateur fictive</small></div>
+ </div>
+ <h2>Notre engagement</h2><div class="card"><strong>Une plateforme utile et transparente.</strong><p class="muted">JAVINOT veut faciliter les rencontres entre clients, vendeurs, prestataires et porteurs d'opportunités.</p></div>
+</section>
+
+<section id="tasks" class="page">
+ <h2>🎯 JAVINOT TASKS</h2><p class="muted">Exemples fictifs de missions. Aucune rémunération n'est proposée dans cette démonstration.</p>
+ <div class="card">
+  <div class="item"><strong>Photographier un produit pour une boutique</strong><div class="muted">Porto-Novo · Exemple de mission</div><div class="price">Montant à définir par le client</div></div>
+  <div class="item"><strong>Aider à saisir un petit catalogue</strong><div class="muted">À distance · Exemple de mission</div><div class="price">Montant à définir par le client</div></div>
+  <div class="item"><strong>Distribuer des flyers pour un commerce</strong><div class="muted">Cotonou · Exemple de mission</div><div class="price">Montant à définir par le client</div></div>
+ </div>
+</section>
+
+<section id="market" class="page">
+ <h2>🛍️ JAVINOT MARKET</h2><p class="muted">Catalogue de démonstration, sans vente ni paiement réel.</p>
+ <div class="card">
+  <div class="item"><strong>Chaussures — exemple</strong><div class="muted">Annonce de démonstration</div><span class="price">Prix à confirmer</span></div>
+  <div class="item"><strong>Accessoires téléphone — exemple</strong><div class="muted">Annonce de démonstration</div><span class="price">Prix à confirmer</span></div>
+  <div class="item"><strong>Articles pour la maison — exemple</strong><div class="muted">Annonce de démonstration</div><span class="price">Prix à confirmer</span></div>
+ </div>
+</section>
+
+<section id="services" class="page">
+ <h2>🧰 JAVINOT SERVICES</h2><p class="muted">Trouver un prestataire ou préparer une demande de service.</p>
+ <div class="card">
+  <div class="item"><strong>Électricité bâtiment</strong><div class="muted">Installation, dépannage et entretien</div></div>
+  <div class="item"><strong>Plomberie</strong><div class="muted">Installation et réparation</div></div>
+  <div class="item"><strong>Coiffure et beauté</strong><div class="muted">Prestations à domicile ou en salon</div></div>
+  <div class="item"><strong>Graphisme et informatique</strong><div class="muted">Création visuelle et assistance numérique</div></div>
+  <div class="item"><strong>Nettoyage et livraison</strong><div class="muted">Services de proximité</div></div>
+ </div>
+ <div class="card" style="margin-top:12px"><h2>Proposer un service</h2>
+  <form id="serviceForm">
+   <div class="field"><label>Nom du professionnel (démo)</label><input required placeholder="Ex. : Jean"></div>
+   <div class="field"><label>Catégorie</label><select><option>Électricité bâtiment</option><option>Plomberie</option><option>Coiffure et beauté</option><option>Graphisme et informatique</option><option>Nettoyage et livraison</option><option>Autre</option></select></div>
+   <div class="field"><label>Ville</label><input placeholder="Ex. : Porto-Novo"></div>
+   <div class="field"><label>Description</label><textarea rows="3" placeholder="Présente ton activité"></textarea></div>
+   <button class="btn full" type="submit">Prévisualiser ma proposition</button>
+  </form><p id="serviceResult" class="notice hidden"></p>
+ </div>
+</section>
+
+<section id="community" class="page">
+ <h2>🤝 JAVINOT COMMUNITY</h2>
+ <div class="card"><strong>Bienvenue dans la communauté JAVINOT.</strong><p class="muted">Un espace pour partager des idées, des conseils et des opportunités professionnelles.</p>
+ <form id="postForm"><div class="field"><label>Ton message de démonstration</label><textarea id="postText" rows="3" placeholder="Écris une publication fictive..."></textarea></div><button class="btn" type="submit">Ajouter à l'aperçu</button></form><div id="posts"></div></div>
+</section>
+
+<section id="account" class="page">
+ <h2>👤 Mon espace</h2><div class="card"><span class="pill">PROFIL LOCAL DE DÉMONSTRATION</span><h3>Bienvenue, futur membre JAVINOT</h3><p class="muted">La création de compte et la connexion ne sont pas encore activées.</p><div class="field"><label>Nom (aperçu uniquement)</label><input placeholder="Ton nom"></div><div class="field"><label>Pays</label><select><option>Bénin</option><option>Togo</option><option>Côte d'Ivoire</option><option>Sénégal</option><option>Autre pays</option></select></div><button class="btn secondary" onclick="alert('La connexion sera développée dans une prochaine version.')">Connexion — bientôt disponible</button></div>
+</section>
+
+<section id="admin" class="page">
+ <h2>⚙️ JAVINOT ADMIN</h2><div class="notice">Espace fictif réservé à la conception. Il n'y a ni compte administrateur sécurisé ni données réelles.</div>
+ <div class="grid" style="margin-top:12px"><div class="tile"><strong>Utilisateurs</strong><div class="muted">À connecter</div></div><div class="tile"><strong>Professionnels</strong><div class="muted">À connecter</div></div><div class="tile"><strong>Annonces</strong><div class="muted">À connecter</div></div></div>
+</section>
+<footer>JAVINOT · Ensemble vers la réussite.<br>Prototype local — aucune transaction réelle.</footer>
+</main>
+<nav>
+ <button class="active" data-page="home" onclick="showPage('home')"><span>⌂</span>Accueil</button>
+ <button data-page="tasks" onclick="showPage('tasks')"><span>🎯</span>Missions</button>
+ <button data-page="market" onclick="showPage('market')"><span>🛍️</span>Market</button>
+ <button data-page="services" onclick="showPage('services')"><span>🧰</span>Services</button>
+ <button data-page="account" onclick="showPage('account')"><span>👤</span>Compte</button>
+</nav>
+<script>
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.getElementById('serviceForm').addEventListener('submit',e=>{
+ e.preventDefault();const r=document.getElementById('serviceResult');r.textContent="Aperçu enregistré uniquement dans cette page. Il n'a pas été envoyé ni sauvegardé sur un serveur.";r.classList.remove('hidden');
+});
+document.getElementById('postForm').addEventListener('submit',e=>{
+ e.preventDefault();const t=document.getElementById('postText');if(!t.value.trim())return;
+ const d=document.createElement('div');d.className='item';const s=document.createElement('strong');s.textContent='Publication de démonstration';const p=document.createElement('p');p.className='muted';p.textContent=t.value;d.append(s,p);document.getElementById('posts').prepend(d);t.value='';
+});
+</script>
+</body>
+</html>
